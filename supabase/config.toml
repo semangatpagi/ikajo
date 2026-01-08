@@ -1,0 +1,16 @@
+project_id = "xmzydscfhbyufbnzzjfk"
+
+[functions.fix-orphaned-profiles]
+verify_jwt = false
+
+[functions.seed-alumni]
+verify_jwt = false
+
+[functions.seed-news]
+verify_jwt = false
+
+[functions.migrate-users]
+verify_jwt = false
+
+[functions.check-reactivation]
+verify_jwt = false
